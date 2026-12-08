@@ -7,6 +7,7 @@ public class Circle extends Shape {
         this.radius = radius;
     }
 
+    @Override
     public double area(){
         return this.radius * this.radius * Math.PI;
     }
