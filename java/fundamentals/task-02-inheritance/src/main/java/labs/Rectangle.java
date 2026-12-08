@@ -11,6 +11,7 @@ public class Rectangle extends Shape {
 
         @Override
         public double area(){
+
         return this.width*this.height;
     }
 }

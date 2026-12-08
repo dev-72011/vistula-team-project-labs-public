@@ -27,7 +27,6 @@ public class TaskList {
                 matches.add(task);
             }
         }
-
         return matches;
     }
 }
