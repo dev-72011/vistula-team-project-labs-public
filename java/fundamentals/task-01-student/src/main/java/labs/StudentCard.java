@@ -8,10 +8,12 @@ public class StudentCard implements StudentInfo {
         this.group = group;
     }
 
+    @Override
     public String getStudentId() {
         return "Student ID: " + this.studentId;
     }
 
+    @Override
     public int getGroup() {
         return this.group;
     }
